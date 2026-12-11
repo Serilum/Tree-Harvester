@@ -1,6 +1,6 @@
 package com.serilum.treeharvester.processing;
 
-import com.natamus.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
 import com.serilum.treeharvester.data.Variables;
 import com.serilum.treeharvester.util.Util;
 import net.minecraft.core.BlockPos;

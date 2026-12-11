@@ -1,7 +1,7 @@
 package com.serilum.treeharvester;
 
-import com.natamus.collective.features.PlayerPlacedBlocksFeature;
-import com.natamus.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.features.PlayerPlacedBlocksFeature;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
 import com.serilum.treeharvester.config.ConfigHandler;
 import com.serilum.treeharvester.data.Variables;
 import com.serilum.treeharvester.networking.PacketRegistration;

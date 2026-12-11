@@ -4,13 +4,10 @@
   "package": "com.serilum.treeharvester.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-
   ],
   "client": [
-  
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1

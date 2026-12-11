@@ -1,7 +1,7 @@
 package com.serilum.treeharvester.networking.packets;
 
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
 import com.serilum.treeharvester.data.HarvestAttempt;
 import com.serilum.treeharvester.util.Reference;
 import com.serilum.treeharvester.util.Util;

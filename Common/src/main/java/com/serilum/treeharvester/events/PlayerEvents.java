@@ -1,6 +1,6 @@
 package com.serilum.treeharvester.events;
 
-import com.natamus.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
 import com.serilum.treeharvester.data.Variables;
 import com.serilum.treeharvester.networking.packets.ToClientSyncHarvestConfigPacket;
 import net.minecraft.server.level.ServerLevel;

@@ -1,9 +1,9 @@
 package com.serilum.treeharvester;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.treeharvester.events.LeafEvents;
 import com.serilum.treeharvester.events.PlayerEvents;
 import com.serilum.treeharvester.events.SaplingEvents;

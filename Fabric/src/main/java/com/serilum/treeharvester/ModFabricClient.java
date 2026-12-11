@@ -1,12 +1,12 @@
 package com.serilum.treeharvester;
 
-import com.natamus.collective.fabric.callbacks.CollectiveClientEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveSoundEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveClientEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveSoundEvents;
 import com.serilum.treeharvester.events.SoundEvents;
 import com.serilum.treeharvester.events.WorldEvents;
 import net.fabricmc.api.ClientModInitializer;
 import com.serilum.treeharvester.util.Reference;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.resources.sounds.SoundInstance;
 import net.minecraft.client.sounds.SoundEngine;

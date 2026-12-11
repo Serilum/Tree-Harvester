@@ -1,6 +1,6 @@
 package com.serilum.treeharvester.networking;
 
-import com.natamus.collective.implementations.networking.api.Network;
+import com.serilum.collective.implementations.networking.api.Network;
 import com.serilum.treeharvester.networking.packets.ToClientHarvestAttemptPacket;
 import com.serilum.treeharvester.networking.packets.ToClientSyncHarvestConfigPacket;
 

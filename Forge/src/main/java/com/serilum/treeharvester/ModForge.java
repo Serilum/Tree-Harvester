@@ -1,7 +1,7 @@
 package com.serilum.treeharvester;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.treeharvester.forge.config.IntegrateForgeConfig;
 import com.serilum.treeharvester.forge.events.*;
 import com.serilum.treeharvester.util.Reference;

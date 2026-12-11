@@ -22,14 +22,14 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.treeharvester]]
     modId="collective"
     type="required"
-    versionRange="[8.84,)"
+    versionRange="[8.92,)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.treeharvester]]
     modId="minecraft"
     type="required"
-    versionRange="[26.3]"
+    versionRange="[26.4]"
     ordering="NONE"
     side="BOTH"
 

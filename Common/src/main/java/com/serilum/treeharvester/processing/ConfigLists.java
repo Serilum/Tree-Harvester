@@ -1,6 +1,6 @@
 package com.serilum.treeharvester.processing;
 
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.treeharvester.config.ConfigHandler;
 import com.serilum.treeharvester.data.Variables;
 import net.minecraft.core.Registry;

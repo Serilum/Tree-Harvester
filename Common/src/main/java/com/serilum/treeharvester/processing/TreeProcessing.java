@@ -1,8 +1,8 @@
 package com.serilum.treeharvester.processing;
 
-import com.natamus.collective.functions.BlockFunctions;
-import com.natamus.collective.functions.CompareBlockFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.BlockFunctions;
+import com.serilum.collective.functions.CompareBlockFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.treeharvester.config.ConfigHandler;
 import com.serilum.treeharvester.data.Variables;
 import com.serilum.treeharvester.util.Util;

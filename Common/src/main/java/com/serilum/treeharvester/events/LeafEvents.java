@@ -1,7 +1,7 @@
 package com.serilum.treeharvester.events;
 
-import com.natamus.collective.functions.BlockFunctions;
-import com.natamus.collective.functions.HashMapFunctions;
+import com.serilum.collective.functions.BlockFunctions;
+import com.serilum.collective.functions.HashMapFunctions;
 import com.serilum.treeharvester.config.ConfigHandler;
 import com.serilum.treeharvester.data.Variables;
 import com.serilum.treeharvester.util.Util;
