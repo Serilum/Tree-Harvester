@@ -156,6 +156,14 @@ public class Util {
 		return ConfigHandler.increasedHarvestingTimePerLogModifier;
 	}
 
+	public static boolean clientHasMod(Player player) {
+		if (!(player instanceof ServerPlayer serverPlayer)) {
+			return true;
+		}
+
+		return Dispatcher.isRegisteredOnClient(ToClientHarvestAttemptPacket.class, serverPlayer);
+	}
+
 	public static boolean hasDurabilityForHarvest(Player player) {
 		if (!ConfigHandler.preventAxeBreakingOnTreeHarvest || !ConfigHandler.loseDurabilityPerHarvestedLog || player.isCreative()) {
 			return true;
