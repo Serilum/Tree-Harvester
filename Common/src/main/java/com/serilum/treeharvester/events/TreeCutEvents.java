@@ -101,6 +101,10 @@ public class TreeCutEvents {
 			return digSpeed;
 		}
 
+		if (!Util.clientHasMod(player)) {
+			return digSpeed;
+		}
+
 		Block block = state.getBlock();
 		if (!Util.isTreeLog(block)) {
 			return digSpeed;
