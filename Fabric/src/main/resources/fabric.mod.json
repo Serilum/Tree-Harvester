@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.1"
+    "collective": ">=9.2"
   },
 
   "custom": {
@@ -44,6 +44,7 @@
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
+	  " losivart",
 	  " MWS",
 	  " Tyler Behl"
   ]

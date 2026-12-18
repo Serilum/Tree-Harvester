@@ -14,7 +14,7 @@ description='''Harvest (nether) trees and giant mushrooms instantly with fast le
 '''
 credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
 
-aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+aternosorg, Cherriesaurus, Linda Jansen, losivart, MWS, Tyler Behl   
 
 If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
 '''
@@ -22,13 +22,13 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.treeharvester]]
     modId="collective"
     mandatory=true
-    versionRange="[9.1,)"
+    versionRange="[9.2,)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.treeharvester]]
     modId="minecraft"
     mandatory=true
-    versionRange="[26.4]"
+    versionRange="[26.4.1]"
     ordering="NONE"
     side="BOTH"
